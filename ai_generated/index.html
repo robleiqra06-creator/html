@@ -1,0 +1,186 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soldier Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <form class="form-card" action="http://google.com" method="post">
+            <h1>Soldier Registration Form</h1>
+            <p class="intro">Complete the personnel and equipment record.</p>
+
+            <input type="hidden" name="form-name" value="soldier-registration">
+
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label>
+                    Full name
+                    <input type="text" name="full-name" placeholder="Enter full name" required>
+                </label>
+
+                <label>
+                    Email address
+                    <input type="email" name="email" placeholder="name@email.com">
+                </label>
+
+                <label>
+                    Password
+                    <input type="password" name="password" placeholder="Create a password">
+                </label>
+
+                <label>
+                    Phone number
+                    <input type="tel" name="phone" placeholder="+44 0000 000000">
+                </label>
+
+                <label>
+                    Website URL
+                    <input type="url" name="website" placeholder="https://example.com">
+                </label>
+
+                <label>
+                    Search personnel record
+                    <input type="search" name="search" placeholder="Search">
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Service Details</legend>
+
+                <label>
+                    Rank
+                    <select name="rank">
+                        <option value="">-- Select rank --</option>
+                        <optgroup label="Junior ranks">
+                            <option>Private</option>
+                            <option>Corporal</option>
+                            <option>Sergeant</option>
+                        </optgroup>
+                        <optgroup label="Officer ranks">
+                            <option>Lieutenant</option>
+                            <option>Captain</option>
+                            <option>Major</option>
+                        </optgroup>
+                    </select>
+                </label>
+
+                <label>
+                    Unit
+                    <input list="units" name="unit" placeholder="Choose or type a unit">
+                </label>
+
+                <datalist id="units">
+                    <option value="Infantry">
+                    <option value="Engineering">
+                    <option value="Medical">
+                    <option value="Communications">
+                </datalist>
+
+                <label>
+                    Military ID number
+                    <input type="number" name="military-id" min="1" placeholder="e.g. 12345">
+                </label>
+
+                <label>
+                    Date of birth
+                    <input type="date" name="birth-date">
+                </label>
+
+                <label>
+                    Registration time
+                    <input type="datetime-local" name="registration-time">
+                </label>
+
+                <label>
+                    Service month
+                    <input type="month" name="service-month">
+                </label>
+
+                <label>
+                    Available week
+                    <input type="week" name="available-week">
+                </label>
+
+                <label>
+                    Training time
+                    <input type="time" name="training-time">
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Equipment Issued</legend>
+
+                <label>
+                    Equipment colour
+                    <input type="color" name="equipment-colour" value="#1f6feb">
+                </label>
+
+                <label>
+                    Equipment photo or document
+                    <input type="file" name="equipment-file">
+                </label>
+
+                <p class="label-text">Equipment condition</p>
+
+                <div class="radio-group">
+                    <label><input type="radio" name="condition" value="excellent"> Excellent</label>
+                    <label><input type="radio" name="condition" value="good"> Good</label>
+                    <label><input type="radio" name="condition" value="inspection"> Needs inspection</label>
+                </div>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" name="uniform-issued">
+                    Uniform issued
+                </label>
+
+                <label class="checkbox-label">
+                    <input type="checkbox" name="helmet-issued">
+                    Helmet issued
+                </label>
+
+                <label>
+                    Equipment quantity
+                    <input type="range" name="quantity" min="0" max="100" value="50">
+                </label>
+
+                <p>Equipment readiness: <meter min="0" max="100" value="85">85%</meter></p>
+                <p>Registration progress: <progress value="70" max="100">70%</progress></p>
+
+                <label>
+                    Notes
+                    <textarea name="notes" rows="5" placeholder="Write any extra notes here..."></textarea>
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>Form Controls</legend>
+
+                <output>Review the form before submitting.</output>
+
+                <div class="button-group">
+                    <input type="submit" value="Submit registration">
+                    <input type="reset" value="Clear form">
+                    <input type="button" value="Normal button">
+                    <button type="button">HTML button</button>
+                </div>
+
+                <!-- This is an image submit button example. -->
+                <input
+                    class="image-button"
+                    type="image"
+                    src="https://via.placeholder.com/160x45/1f6feb/ffffff?text=Image+Submit"
+                    alt="Submit with image button"
+                >
+            </fieldset>
+        </form>
+    </main>
+
+</body>
+</html>

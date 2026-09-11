@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Global Attributes Demo</title>
+</head>
+
+<body>
+
+<!-- =========================================
+HEADER
+========================================= -->
+<header
+id="top"
+class="site-header"
+title="This is the website header"
+data-section="header">
+
+<h1>HTML Global Attributes</h1>
+
+<p>
+This page demonstrates different HTML elements
+and global attributes.
+</p>
+
+<!-- Navigation -->
+<nav aria-label="Main navigation">
+<a href="#text">Text</a>
+<a href="#lists">Lists</a>
+<a href="#table">Table</a>
+<a href="#form">Form</a>
+</nav>
+
+</header>
+
+
+<hr>
+
+
+<!-- =========================================
+MAIN
+========================================= -->
+<main id="main-content" class="main">
+
+<!-- =====================================
+TEXT ELEMENTS
+===================================== -->
+<section
+id="text"
+class="content-section"
+title="Text examples"
+data-topic="html-text">
+
+<h2>Text Elements</h2>
+
+<p>
+This is a normal paragraph.
+</p>
+
+<p>
+<strong>Strong text</strong><br>
+<em>Emphasized text</em><br>
+<mark>Highlighted text</mark><br>
+<small>Small text</small><br>
+<del>Deleted text</del><br>
+<ins>Inserted text</ins><br>
+H<sub>2</sub>O<br>
+X<sup>2</sup>
+</p>
+
+<p>
+Here is some <code>HTML code</code>.
+</p>
+
+<p>
+Press <kbd>Ctrl</kbd> + <kbd>S</kbd> to save.
+</p>
+
+<blockquote
+cite="https://example.com"
+title="Example quotation">
+
+This is a block quotation.
+
+</blockquote>
+
+<p>
+The <abbr title="HyperText Markup Language">HTML</abbr>
+language is used to structure webpages.
+</p>
+
+<p>
+This is a
+<span
+    class="special-text"
+    style="font-weight: bold;"
+    title="A span element"
+    data-type="text">
+    span element
+</span>.
+</p>
+
+</section>
+
+
+<!-- =====================================
+GLOBAL ATTRIBUTES
+===================================== -->
+<section id="global-attributes">
+
+<h2>Global Attributes</h2>
+
+<!-- id -->
+<p id="paragraph-1">
+This element has an <code>id</code>.
+</p>
+
+<!-- class -->
+<p class="important">
+This element has a <code>class</code>.
+</p>
+
+<!-- style -->
+<p style="font-size: 20px;">
+This element uses the <code>style</code> attribute.
+</p>
+
+<!-- title -->
+<p title="This appears when you hover over me">
+Hover over this text.
+</p>
+
+<!-- hidden -->
+<p hidden>
+You cannot normally see this paragraph.
+</p>
+
+<!-- contenteditable -->
+<p contenteditable="true">
+You can edit this text directly!
+</p>
+
+<!-- spellcheck -->
+<p contenteditable="true" spellcheck="true">
+This text can be spell checked.
+</p>
+
+<!-- draggable -->
+<p draggable="true">
+This element is draggable.
+</p>
+
+<!-- tabindex -->
+<button tabindex="1">
+Button with tabindex
+</button>
+
+<!-- accesskey -->
+<button accesskey="h">
+Press Alt + H to access this button.
+</button>
+
+<!-- lang -->
+<p lang="fr">
+Bonjour tout le monde.
+</p>
+
+<!-- dir -->
+<p dir="rtl">
+This paragraph uses right-to-left direction.
+</p>
+
+<!-- translate -->
+<p translate="no">
+MyBrand should not be translated.
+</p>
+
+<!-- data-* -->
+<p
+id="student"
+class="student-name"
+data-student-id="123"
+data-course="web-development">
+Student information stored using data-* attributes.
+</p>
+
+<!-- inert -->
+<div inert>
+This section is temporarily inactive.
+</div>
+
+</section>
+
+
+<!-- =====================================
+LISTS
+===================================== -->
+<section id="lists">
+
+<h2>Lists</h2>
+
+<h3>Unordered List</h3>
+
+<ul>
+<li>HTML</li>
+<li>CSS</li>
+<li>JavaScript</li>
+</ul>
+
+
+<h3>Ordered List</h3>
+
+<ol>
+<li>Open VS Code</li>
+<li>Create HTML file</li>
+<li>Write HTML</li>
+</ol>
+
+
+<h3>Description List</h3>
+
+<dl>
+
+<dt>HTML</dt>
+<dd>Language used to structure webpages.</dd>
+
+<dt>CSS</dt>
+<dd>Language used to style webpages.</dd>
+
+<dt>JavaScript</dt>
+<dd>Programming language used to add interactivity.</dd>
+
+</dl>
+
+</section>
+
+
+<!-- =====================================
+IMAGE AND FIGURE
+===================================== -->
+<section id="media">
+
+<h2>Media</h2>
+
+<figure
+class="image-container"
+title="Example figure">
+
+<img
+    src="https://via.placeholder.com/400"
+    alt="Placeholder image"
+    width="400"
+    height="400">
+
+<figcaption>
+    Example image with a caption.
+</figcaption>
+
+</figure>
+
+</section>
+
+
+<!-- =====================================
+TABLE
+===================================== -->
+<section id="table">
+
+<h2>Student Table</h2>
+
+<table>
+
+<caption>Student Information</caption>
+
+<thead>
+    <tr>
+        <th>Name</th>
+        <th>Course</th>
+        <th>Grade</th>
+    </tr>
+</thead>
+
+<tbody>
+
+    <tr>
+        <td>Ahmed</td>
+        <td>HTML</td>
+        <td>A</td>
+    </tr>
+
+    <tr>
+        <td>Ali</td>
+        <td>CSS</td>
+        <td>B</td>
+    </tr>
+
+</tbody>
+
+<tfoot>
+    <tr>
+        <td colspan="3">
+            End of student list
+        </td>
+    </tr>
+</tfoot>
+
+</table>
+
+</section>
+
+
+<!-- =====================================
+FORM
+===================================== -->
+<section id="form">
+
+<h2>Contact Form</h2>
+
+<form>
+
+<fieldset>
+
+    <legend>Personal Information</legend>
+
+    <label for="name">
+        Name:
+    </label>
+
+    <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Enter your name"
+        autocomplete="name">
+
+    <br><br>
+
+
+    <label for="email">
+        Email:
+    </label>
+
+    <input
+        type="email"
+        id="email"
+        name="email"
+        placeholder="Enter your email"
+        autocomplete="email">
+
+    <br><br>
+
+
+    <label for="message">
+        Message:
+    </label>
+
+    <br>
+
+    <textarea
+        id="message"
+        name="message"
+        rows="5"
+        cols="30">
+    </textarea>
+
+    <br><br>
+
+
+    <label for="course">
+        Choose a course:
+    </label>
+
+    <select id="course" name="course">
+
+        <option value="html">
+            HTML
+        </option>
+
+        <option value="css">
+            CSS
+        </option>
+
+        <option value="javascript">
+            JavaScript
+        </option>
+
+    </select>
+
+    <br><br>
+
+
+    <button
+        type="submit"
+        title="Submit the form">
+        Submit
+    </button>
+
+</fieldset>
+
+</form>
+
+</section>
+
+
+<!-- =====================================
+DETAILS / SUMMARY
+===================================== -->
+<section id="details">
+
+<h2>Details Element</h2>
+
+<details>
+
+<summary>
+    Click to learn about HTML
+</summary>
+
+<p>
+    HTML stands for HyperText Markup Language.
+</p>
+
+</details>
+
+</section>
+
+
+<!-- =====================================
+PROGRESS / METER
+===================================== -->
+<section id="progress">
+
+<h2>Progress</h2>
+
+<p>
+Course progress:
+<progress
+    value="70"
+    max="100">
+    70%
+</progress>
+</p>
+
+<p>
+Disk usage:
+<meter
+    value="0.6"
+    min="0"
+    max="1">
+    60%
+</meter>
+</p>
+
+</section>
+
+</main>
+
+
+<hr>
+
+
+<!-- =========================================
+FOOTER
+========================================= -->
+<footer
+id="footer"
+class="site-footer"
+title="Website footer"
+data-section="footer">
+
+<address>
+Contact us at:
+<a href="mailto:example@email.com">
+example@email.com
+</a>
+</address>
+
+<p>
+&copy; 2026 My Website
+</p>
+
+</footer>
+
+</body>
+</html>
